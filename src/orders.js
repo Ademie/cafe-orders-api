@@ -1,5 +1,5 @@
 import { randomUUID } from 'node:crypto';
-import { findItem, MENU } from './menu.js';
+import { findItem} from './menu.js';
 import { isOpen, OPENS, CLOSES } from './hours.js';
 
 const MAX_QUANTITY = 10;
@@ -11,7 +11,7 @@ export function createOrder(lines, now = new Date()) {
   if (!isOpen(now)) {
     throw new OrderError(`Sorry, we're closed. Orders open ${OPENS}:00 to ${CLOSES}:00.`);
   }
-  if (!Array.isArray(lines) || lines.length == 0) {
+  if (!Array.isArray(lines) || lines.length === 0) {
     throw new OrderError('An order needs at least one item.');
   }
   let total = 0;

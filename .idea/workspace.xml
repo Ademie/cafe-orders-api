@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1e07bfce-6134-4ded-9d8e-d16fbe83d16e" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.676228133139404" />
+      <entry key="MS500" value="2.592301715630546" />
+      <entry key="S2" value="2.888526368672958" />
+      <entry key="S5" value="3.1397413284181557" />
+      <entry key="S10" value="4.964160870543202" />
+      <entry key="S30" value="17.952707058386633" />
+      <entry key="S60" value="30.88861439403322" />
+      <entry key="M2" value="42.64488780268332" />
+      <entry key="M5" value="53.28352571500894" />
+      <entry key="M10" value="57.80616742004158" />
+      <entry key="M15" value="59.455895152501114" />
+      <entry key="M30" value="61.229647257968914" />
+      <entry key="H1" value="65.78431166018844" />
+      <entry key="H2" value="97.6126647175737" />
+      <entry key="H4" value="171.67069237571283" />
+      <entry key="D1" value="344.0936394064132" />
+      <entry key="W1" value="393.8813892722796" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="1.5041092355372793E-212" />
+      <entry key="S60" value="2.782999474939803E-106" />
+      <entry key="M2" value="4.547621579376926E-53" />
+      <entry key="M5" value="4.215785557521455E-21" />
+      <entry key="M10" value="1.9596840454286006E-10" />
+      <entry key="M15" value="7.23590237230384E-7" />
+      <entry key="M30" value="0.002871338935045155" />
+      <entry key="H1" value="0.19300536139169347" />
+      <entry key="H2" value="1.6254844040551206" />
+      <entry key="H4" value="4.756144810898308" />
+      <entry key="D1" value="11.689490511967682" />
+      <entry key="W1" value="13.643727299179151" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.643969343770774" />
+      <entry key="MS500" value="2.5807278070738273" />
+      <entry key="S2" value="2.8852165564894823" />
+      <entry key="S5" value="3.1373133159369457" />
+      <entry key="S10" value="4.955442305867304" />
+      <entry key="S30" value="17.9353967462831" />
+      <entry key="S60" value="30.874713860835335" />
+      <entry key="M2" value="42.63601014828837" />
+      <entry key="M5" value="53.279390491126314" />
+      <entry key="M10" value="57.80398887222481" />
+      <entry key="M15" value="59.45441766384405" />
+      <entry key="M30" value="61.23176142804516" />
+      <entry key="H1" value="65.97675590562967" />
+      <entry key="H2" value="99.23713962022269" />
+      <entry key="H4" value="176.42549940980965" />
+      <entry key="D1" value="355.7825891767125" />
+      <entry key="W1" value="407.5250263217733" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NBZd3AOkAn917ntQ91y5Uq74qZ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.hours in UTC.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;add-ci-gate&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/Shared/cafe-orders-api-practice&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/test" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1e07bfce-6134-4ded-9d8e-d16fbe83d16e" name="Changes" comment="" />
+      <created>1796722504908</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796722504908</updated>
+      <workItem from="1796722505948" duration="9343000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <watches-manager>
+      <configuration name="NodeJSConfigurationType">
+        <watch expression="this" />
+        <watch expression="date" />
+      </configuration>
+    </watches-manager>
+  </component>
+</project>
